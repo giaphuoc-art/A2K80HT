@@ -111,3 +111,159 @@ h1 {
     width: 100%; /* Mỗi hàng 1 sản phẩm */
   }
 }
+.footer {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px 0;
+  border-bottom: 5px solid #e91d9b;
+  text-align: left;
+}
+
+.footer-section {
+  width: 22%;
+}
+
+.footer-section h3 {
+  color: #111;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.footer-section p,
+.footer-section a {
+  font-size: 14px;
+  color: #333;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #e91d9b;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  background-color: #e91d9b;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.footer-logo h1 {
+  font-size: 40px;
+  margin: 0;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: white;
+}
+
+.footer-logo p {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.footer-info {
+  text-align: right;
+  font-size: 13px;
+}
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f4f4f4;
+}
+
+
+.logo-title {
+  background-color: #e91d9b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 10px;
+}
+
+.logo-title img {
+  height: 60px;
+  width: auto;
+}
+
+.logo-title h1 {
+  color: #ffffff;
+  font-size: 22px;
+  text-align: center;
+}
+
+
+.main-menu {
+  background-color: #e91d9b;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 10px 0;
+}
+
+.main-menu li {
+  position: relative;
+}
+
+.main-menu > li > a {
+  color: #f8f8f8;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 10px 20px;
+  display: block;
+  transition: background-color 0.3s;
+}
+
+.main-menu > li > a:hover {
+  background-color: #ca0123;
+  color: #000;
+  border-radius: 8px;
+}
+
+
+.sub-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #e91d9b;
+  list-style: none;
+  width: 220px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  z-index: 999;
+}
+
+.sub-menu li a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  padding: 10px 15px;
+  transition: background-color 0.3s;
+}
+
+.sub-menu li a:hover {
+  background-color:#ca0123;
+  color: #000;
+}
+
+
+.main-menu li:hover > .sub-menu {
+  display: block;
+}
